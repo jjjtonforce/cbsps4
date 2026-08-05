@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Bem-vindo | Cobasi</title>
+<style>
+  :root {
+    --bordo: #0c6b73;
+    --rose-suave: #e2f4f5;
+    --dourado: #E67500;
+    --verde: #12959e;
+    --tinta: #1a1a1a;
+    --cinza: #515154;
+    --cinza-claro: #86868b;
+    --linha: rgba(12, 107, 115, .13);
+    --sombra: rgba(12, 107, 115, .10);
+    --sans: 'Montserrat', sans-serif;
+    --bg: #f5f5f5;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    font-family: var(--sans);
+    background: var(--bg);
+    color: var(--tinta);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  button { font-size: 16px; font-family: inherit; }
+  img { max-width: 100%; display: block; }
+</style>
+<link rel="stylesheet" href="boas-vindas.css">
+</head>
+<body>
+
+<div id="modalWelcome">
+
+  <!-- Fundo decorativo -->
+  <div class="wel-blobs" aria-hidden="true">
+    <span class="wel-blob wel-blob-1"></span>
+    <span class="wel-blob wel-blob-2"></span>
+    <span class="wel-blob wel-blob-3"></span>
+  </div>
+
+  <!-- Passo 1: Bem-vindo -->
+  <div class="wel-tela" data-wel="1">
+    <img class="wel-logo" src="imagens/logo-cobasi-semfundo.png" alt="Cobasi" onerror="this.remove()">
+    <h2 class="wel-ola">👋 Bem-vindo!</h2>
+    <div class="wel-lead">Seu pedido começa aqui.</div>
+    <p class="wel-txt">Escolha o que procura em poucos passos e mostraremos apenas os produtos ideais para você.</p>
+    <div class="wel-dots"><span class="wel-dot on"></span><span class="wel-dot"></span></div>
+    <button class="wel-btn" type="button" data-acao="proxima-tela">Começar&nbsp;→</button>
+  </div>
+
+  <img class="footer-cobasi" src="imagens/footer-cobasi.svg" alt="" aria-hidden="true" onerror="this.remove()">
+
+  <!-- Passo 2: Cobasi Já -->
+  <div class="wel-tela" data-wel="2" style="display:none">
+    <img class="wel-logo wel-logo-ja" src="imagens/cobasi-ja.svg" alt="Cobasi Já" onerror="this.remove()">
+    <h2 class="wel-ola wel-ola-2"><span class="l1">Receba seus produtos</span><span class="l2">em&nbsp;<em>até 1 hora</em> 🚚</span></h2>
+    <p class="wel-txt">Todos os produtos deste portal fazem parte do <em>Cobasi&nbsp;Já</em>. Selecione a categoria desejada e mostraremos apenas os produtos ideais para o seu pet.</p>
+    <div class="wel-dots wel-dots-2"><span class="wel-dot"></span><span class="wel-dot on"></span></div>
+    <button class="wel-btn wel-btn-2" type="button" data-acao="concluir">Encontrar meus produtos&nbsp;→</button>
+    <p class="wel-nota">*Entrega em até 1 hora conforme disponibilidade da região.</p>
+  </div>
+</div>
+
+<script src="boas-vindas.js"></script>
+</body>
+</html>
